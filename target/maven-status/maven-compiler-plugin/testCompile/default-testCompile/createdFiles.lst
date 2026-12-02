@@ -1,0 +1,4 @@
+io/github/alexcorreadev/event_sourced_order_tracker/EventSourcedOrderTrackerApplicationTests.class
+io/github/alexcorreadev/domain/model/OrderTest.class
+io/github/alexcorreadev/infrastructure/projection/OrderProjectionHandlerTest.class
+io/github/alexcorreadev/event_sourced_order_tracker/application/command/OrderCommandHandlerTest.class
