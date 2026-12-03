@@ -66,23 +66,6 @@ public class EventStoreDbRepository implements EventStoreRepository {
         }
     }
 
-    @Override
-    public long getCurrentRevision(String orderId) {
-        ReadStreamOptions options = ReadStreamOptions.get()
-                .backwards()
-                .fromEnd()
-                .maxCount(1);
-        try {
-            ReadResult result = client.readStream("order-" + orderId, options).get();
-            if (result.getEvents().isEmpty()) {
-                return -1L;
-            }
-            return result.getEvents().get(0).getOriginalEvent().getRevision();
-        } catch (Exception e) {
-            return -1L;
-        }
-    }
-
     private EventData serialize(Object event) {
         try {
             String eventType = event.getClass().getSimpleName();

@@ -15,9 +15,4 @@ public interface EventStoreRepository {
      * @param expectedRevision versão esperada do stream (-1 para novo stream)
      */
     void save(String orderId, List<Object> events, long expectedRevision);
-
-    /**
-     * Retorna a versão atual do stream (número de eventos - 1). Retorna -1 se não existir.
-     */
-    long getCurrentRevision(String orderId);
 }
