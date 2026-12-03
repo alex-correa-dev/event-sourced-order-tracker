@@ -1,0 +1,76 @@
+@use '../styles/variables' as *;
+
+.timeline {
+  position: relative;
+  margin-top: 2rem;
+  padding-left: 2rem;
+
+  &::before {
+    content: '';
+    position: absolute;
+    left: 1.1rem;
+    top: 0.5rem;
+    bottom: 0.5rem;
+    width: 2px;
+    background: $color-border;
+  }
+}
+
+.timeline-item {
+  position: relative;
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.timeline-marker {
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+}
+
+.timeline-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  background: white;
+  border: 2px solid $color-border;
+  border-radius: 50%;
+  font-size: 1rem;
+}
+
+.timeline-content {
+  background: white;
+  border: 1px solid $color-border;
+  border-radius: $radius-sm;
+  padding: 1rem;
+  flex: 1;
+
+  .timeline-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+
+    time {
+      color: $color-text-muted;
+      font-size: 0.85rem;
+    }
+  }
+
+  p {
+    margin: 0;
+    color: #4b5563;
+  }
+}
+
+.empty-timeline {
+  text-align: center;
+  color: $color-text-muted;
+  padding: 2rem;
+}

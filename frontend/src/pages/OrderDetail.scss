@@ -1,0 +1,48 @@
+@use '../styles/variables' as *;
+
+.order-detail {
+  .back-link {
+    display: inline-block;
+    margin-bottom: 1rem;
+    color: $color-primary;
+    text-decoration: none;
+    font-weight: 500;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.order-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+
+  h1 {
+    margin: 0;
+  }
+}
+
+.advance-button {
+  background: $color-primary;
+  color: white;
+  border: none;
+  border-radius: $radius-sm;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+
+  &:hover:not(:disabled) {
+    background: $color-primary-dark;
+  }
+
+  &:disabled {
+    background: $color-primary-light;
+    cursor: not-allowed;
+  }
+}
