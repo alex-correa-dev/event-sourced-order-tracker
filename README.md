@@ -225,7 +225,7 @@ src/main/java/io/github/alexcorreadev/event_sourced_order_tracker/
 
 **Alex Corrêa**
 
-- GitHub: [@alexcorreadev](https://github.com/alexcorreadev)
+- GitHub: [alex-correa-dev](https://github.com/alex-correa-dev/event-sourced-order-tracker)
 - LinkedIn: [alex-correa](https://www.linkedin.com/in/alex-corr%C3%AAa-947955a2/)
 
 ---
