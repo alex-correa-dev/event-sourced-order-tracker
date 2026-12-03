@@ -1,4 +1,0 @@
-/home/alex/Projects/event-sourced-order-tracker/src/test/java/io/github/alexcorreadev/application/command/OrderCommandHandlerTest.java
-/home/alex/Projects/event-sourced-order-tracker/src/test/java/io/github/alexcorreadev/domain/model/OrderTest.java
-/home/alex/Projects/event-sourced-order-tracker/src/test/java/io/github/alexcorreadev/event_sourced_order_tracker/EventSourcedOrderTrackerApplicationTests.java
-/home/alex/Projects/event-sourced-order-tracker/src/test/java/io/github/alexcorreadev/infrastructure/projection/OrderProjectionHandlerTest.java
